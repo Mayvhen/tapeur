@@ -1,0 +1,24 @@
+[package]
+name = "tapeur"
+version = "0.9.4"
+edition = "2024"
+
+[dependencies]
+openssl = "0.10"
+base64 = "0.22"
+unicode-segmentation = "1"
+eframe = { version = "0.38.0", default-features = false, features = ["glow", "default_fonts", "system_fonts", "clipboard", "x11", "wayland"] }
+serde_json = "1.0.157"
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "webp", "gif"] }
+url = "2"
+regex = "1"
+keyring = { version = "=3.6.3", default-features = false, features = ["sync-secret-service", "crypto-openssl"] }
+gtk4 = "0.9"
+webkit6 = "0.4"
+xitter-txid = "=0.2.0"
+ureq = { version = "3.6.0", default-features = false, features = ["native-tls", "json"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

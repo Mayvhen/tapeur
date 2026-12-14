@@ -1,0 +1,13 @@
+{
+  "__typename": "User",
+  "rest_id": "11348282",
+  "core": {
+    "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+    "name": "NASA",
+    "screen_name": "NASA"
+  },
+  "avatar": {"image_url": "https://pbs.twimg.com/profile_images/1/a_normal.jpg"},
+  "banner": {"image_url": "https://pbs.twimg.com/profile_banners/11348282/1788992290"},
+  "profile_bio": {"description": "Exploring the universe."},
+  "location": {"location": "Pale Blue Dot"}
+}
